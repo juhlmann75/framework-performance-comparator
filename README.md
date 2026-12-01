@@ -1,10 +1,20 @@
 # framework-performance-comparator
 Tool to compare the performance of various frameworks
+
 ## Prerequisites
 
+- Java 21
 - [k6](https://k6.io/docs/getting-started/installation)
 - [NodeJS](https://nodejs.org/en/download/)
 - [Yarn](https://yarnpkg.com/getting-started/install) (optional)
+
+## Build/Run frameworks
+
+```bash
+./gradlew build --console plain
+./gradlew :frameworks:springboot-mvc:bootRun --args='--server.port=8810'
+./gradlew :frameworks:springboot-webflux:bootRun --args='--server.port=8820'
+```
 
 ## K6 Installation
 
